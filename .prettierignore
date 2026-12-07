@@ -1,0 +1,10 @@
+node_modules/
+package-lock.json
+reports/archive/**
+reports/api-discovery/**/*.json
+reports/api-discovery/**/*.csv
+screenshots/**
+coverage/
+dist/
+reports/mochawesome/**
+reports/orders/**

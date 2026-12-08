@@ -10,6 +10,10 @@ node_modules/
 reports/mochawesome/
 reports/orders/*.pdf
 
+# Local Excel reports
+/docs/BUG-REPORT.xlsx
+/docs/TEST-REPORT.xlsx
+
 # Generated screenshots (curated evidence is kept in screenshots/evidence/)
 screenshots/actual/
 screenshots/diff/

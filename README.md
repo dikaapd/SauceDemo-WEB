@@ -4,12 +4,14 @@ This project tests the shopping flow in SauceDemo (Swag Labs), from signing in a
 
 The project also checks network traffic recorded by Chrome and tests a practice API for orders. The orders API suite starts its own local server and runs without Chrome or a SauceDemo account.
 
-## Test results and bugs
+## Test plan and reports
+
+The next regression cycle focuses on login and sessions, cart contents, checkout totals and receipts, the orders API, and the two previously failing cases. The plan maps each area to its tests and reserves two hours of the proposed eight-hour window for investigation and retesting. [Read the regression test plan](docs/TEST-PLAN.md).
 
 The 7 December 2026 review recorded **99 passes and 2 failures across 101 tests**. The failures cover a whitespace-only first name accepted at checkout and a product button that still shows **Remove** after the cart is reset.
 
-- [Test report with results by area](docs/TEST-REPORT.md)
-- [Bug report with reproduction steps and evidence](docs/BUG-REPORT.md)
+- Test results by area and individual case. [Markdown summary](docs/TEST-REPORT.md) · [Excel workbook](docs/TEST-REPORT.xlsx)
+- Bug reproduction steps, expected and actual behavior, and supporting evidence. [Markdown report](docs/BUG-REPORT.md) · [Excel workbook](docs/BUG-REPORT.xlsx)
 - [Test results and archived reports](reports/README.md)
 
 ## Setup

@@ -1,5 +1,15 @@
 # SauceDemo Automated Tests
 
+[![QA Automation Quality Checks](https://github.com/dikaapd/SauceDemo-WEB/actions/workflows/ci.yml/badge.svg)](https://github.com/dikaapd/SauceDemo-WEB/actions/workflows/ci.yml)
+
+| | |
+| --- | --- |
+| **Application under test** | [SauceDemo (Swag Labs)](https://www.saucedemo.com/) |
+| **Stack** | JavaScript (Node.js 22), Selenium WebDriver, Mocha, Mochawesome, PixelMatch, ESLint, Prettier |
+| **Scope** | 101 tests: UI (login, sessions, catalog, product details, cart, checkout, navigation), Chrome network checks, request classifier unit tests, local orders API |
+| **Latest review** | 7 December 2026: 99 passed, 2 failed on real defects ([bug report](docs/BUG-REPORT.md)) |
+| **QA documents** | [Test plan](docs/TEST-PLAN.md) · [Test report](docs/TEST-REPORT.md) · [Bug report](docs/BUG-REPORT.md) |
+
 This project tests the shopping flow in SauceDemo (Swag Labs), from signing in and selecting products to completing an order and checking its PDF receipt. The tests use JavaScript and Mocha. Selenium WebDriver controls Chrome, and the page objects in `pages/` define how the tests interact with each page.
 
 The project also checks network traffic recorded by Chrome and tests a practice API for orders. The orders API suite starts its own local server and runs without Chrome or a SauceDemo account.
